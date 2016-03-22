@@ -2,7 +2,7 @@
 msaytouma@gmail.com
 +221784741922
 
-[Equipe saytouma](https://drive.google.com/open?id=0BxUMPHow-P3TYzdKdWpzcF8wbXc)
+![Equipe saytouma](https://www.dropbox.com/home?preview=Diapo2Saytouma.jpg)
 
 #SAYTOUMA  est une #application #mobile et #web permettant de faire un suivi quotidien des #patients #diabétiques ou #hypertendus.
 
@@ -17,6 +17,7 @@ Saytouma se veut être la plateforme médicale par excellence  dans le domaine d
 [Lien vers APK](bit.ly/1pH9u4A)
 
 [](https://drive.google.com/open?id=0BxUMPHow-P3TUEJJZEdnV0FoWGs)
+
 [Pitch en français](https://drive.google.com/open?id=0BxUMPHow-P3TbkdXekJJdXNESlE)
 
 [Pitch en anglais](https://drive.google.com/open?id=0BxUMPHow-P3TMXFaX0NGWHpucTg)
