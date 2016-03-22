@@ -2,7 +2,7 @@
 msaytouma@gmail.com
 +221784741922
 
-[Equipe saytouma](https://github.com/mobilesenegal/saytouma/blob/master/equipesaytouma.jpg?raw=true)
+![](https://github.com/mobilesenegal/saytouma/blob/master/equipesaytouma.jpg)
 
 SAYTOUMA  est une application mobile et #web permettant de faire un suivi quotidien des patients diabétiques ou hypertendus.
 
