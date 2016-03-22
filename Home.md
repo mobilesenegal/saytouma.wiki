@@ -24,6 +24,8 @@ Saytouma se veut être la plateforme médicale par excellence  dans le domaine d
 
 [Pitch en anglais](https://drive.google.com/open?id=0BxUMPHow-P3TMXFaX0NGWHpucTg)
 
+[Poster](https://drive.google.com/open?id=0BxUMPHow-P3TUXFxS1ljbVBuMHc)
+
 
 
  
