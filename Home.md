@@ -2,7 +2,7 @@
 msaytouma@gmail.com
 +221784741922
 
-![Equipe saytouma](https://drive.google.com/open?id=0BxUMPHow-P3TYzdKdWpzcF8wbXc)
+[Equipe saytouma](https://drive.google.com/open?id=0BxUMPHow-P3TYzdKdWpzcF8wbXc)
 
 #SAYTOUMA  est une #application #mobile et #web permettant de faire un suivi quotidien des #patients #diabétiques ou #hypertendus.
 
