@@ -4,7 +4,7 @@ msaytouma@gmail.com
 
 ![Equipe saytouma](https://drive.google.com/open?id=0BxUMPHow-P3TYzdKdWpzcF8wbXc)
 
-#SAYTOUMA  est une #application #mobile et #web permettant de faire un suivi quotidien des #patients #diabétiques et ou #hypertendus.
+#SAYTOUMA  est une #application #mobile et #web permettant de faire un suivi quotidien des #patients #diabétiques ou #hypertendus.
 
 ## **Description de l'application**
 En Afrique et plus particulièrement au Sénégal, l’accès au soin et le suivi des diabétiques et ou hypertendus restent une problématique majeure. 
