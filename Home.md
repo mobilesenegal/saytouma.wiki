@@ -16,7 +16,7 @@ Saytouma se veut être la plateforme médicale par excellence  dans le domaine d
 
 [Lien vers APK](bit.ly/1pH9u4A)
 
-[](https://drive.google.com/open?id=0BxUMPHow-P3TUEJJZEdnV0FoWGs)
+![](https://github.com/mobilesenegal/saytouma/blob/master/capture.PNG)
 
 [Pitch en français](https://drive.google.com/open?id=0BxUMPHow-P3TbkdXekJJdXNESlE)
 
