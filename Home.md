@@ -18,6 +18,8 @@ Saytouma se veut être la plateforme médicale par excellence  dans le domaine d
 
 ![](https://github.com/mobilesenegal/saytouma/blob/master/capture.PNG)
 
+![](https://github.com/mobilesenegal/saytouma/blob/master/meddd.PNG)
+
 [Pitch en français](https://drive.google.com/open?id=0BxUMPHow-P3TbkdXekJJdXNESlE)
 
 [Pitch en anglais](https://drive.google.com/open?id=0BxUMPHow-P3TMXFaX0NGWHpucTg)
