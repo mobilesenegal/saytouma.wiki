@@ -6,11 +6,11 @@ SAYTOUMA  est une application mobile et web permettant de faire un suivi quotidi
 
 msaytouma@gmail.com, +221784741922
 
-# **Equipe **
+# **Equipe**
 
 ![](https://github.com/mobilesenegal/saytouma/blob/master/equipesaytouma.jpg)
 
-# **Google Play **
+# **Google Play**
 
 Téléchargez l'application [ici](bit.ly/1pH9u4A)
 
